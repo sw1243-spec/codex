@@ -1,0 +1,30 @@
+.env
+*.env
+.env.*
+!.env.example
+
+.audit/
+tmp/
+temp/
+*.log
+
+# Original workbooks, documents, and generated business data are intentionally excluded.
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.csv
+*.tsv
+*.doc
+*.docx
+*.pdf
+
+# Local executables and packaged artifacts.
+*.exe
+*.dll
+*.msi
+*.zip
+*.7z
+
+# Office lock files.
+~$*
