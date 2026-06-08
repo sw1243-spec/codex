@@ -8,6 +8,25 @@ tmp/
 temp/
 *.log
 
+# Python environments, caches, and package outputs.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+*.spec
+
+# Local desktop runtime and frontend build artifacts.
+runtime_tcl/
+_webengine_profile/
+tmp_conversion/
+node_modules/
+frontend_preview/dist/
+
 # Original workbooks, documents, and generated business data are intentionally excluded.
 *.xls
 *.xlsx
@@ -18,6 +37,9 @@ temp/
 *.doc
 *.docx
 *.pdf
+
+# Public sample glossary used by the translator.
+!apps/work-instruction-translator/data/glossary.csv
 
 # Local executables and packaged artifacts.
 *.exe

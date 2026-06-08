@@ -1,10 +1,17 @@
-# Excel VBA Automation Portfolio
+# Automation Portfolio
 
-This repository collects reusable Excel VBA automation modules extracted from internal workbook projects and sanitized for public sharing.
+This repository collects reusable desktop, API, and Excel VBA automation projects sanitized for public sharing.
 
-The original `.xlsm`, `.xlsx`, `.docx`, executable files, and real business data are not included. The repository contains source modules only, plus local configuration examples.
+The original workbooks, documents, executable files, packaged archives, and real business data are not included. The repository contains source code, generic sample data, and local configuration examples only.
 
-## Projects
+## Desktop Applications
+
+| Folder | Application |
+| --- | --- |
+| `apps/shift-scheduler` | Windows shift scheduling desktop application with an optional FastAPI and SQL Server backend. |
+| `apps/work-instruction-translator` | Desktop batch translator for DOCX, PPTX, XLSX, and PDF work instructions. |
+
+## Excel VBA Projects
 
 | Folder | Automation |
 | --- | --- |
@@ -19,7 +26,8 @@ The original `.xlsm`, `.xlsx`, `.docx`, executable files, and real business data
 
 - Real `.env` files are ignored by Git.
 - Office source workbooks and generated data files are ignored by Git.
-- No API keys, passwords, tokens, or HTTP endpoints are stored in the committed VBA source.
+- Python caches, virtual environments, frontend builds, and packaged application artifacts are ignored by Git.
+- No API keys, passwords, or tokens are stored in the committed source.
 - Hardcoded personal paths and user-specific messages were removed or generalized before publishing.
 
 ## Using the Modules
